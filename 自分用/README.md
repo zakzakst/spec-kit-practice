@@ -8,6 +8,9 @@
 - chat.promptFilesLocations
 - chat.agentFilesLocations
 
+## やりたい
+- claudでagentを利用する
+
 ## 作りたい
 
 > 現在下記プロンプトファイルを作成中です
